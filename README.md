@@ -11,4 +11,4 @@ I work on applied AI and machine learning, and I make games. At [mgCode](https:/
 <a href="https://joaopedrocarvalho.vercel.app/#rusty"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rusty-dark.svg"><img src="assets/card-rusty-light.svg" width="49%" alt="Rusty: a native Windows terminal written in Rust. Private."></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="AI and machine learning: Python, PyTorch, NumPy, LLMs, RAG, MCP, Whisper. Game development: Unreal Engine, C++, Lua and Luau. Systems and backend: Rust, C#, .NET, TypeScript, Go, PostgreSQL, Docker, Linux."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="AI and machine learning: Python, PyTorch, NumPy, LLMs, RAG, MCP, Whisper. Game development: Unreal Engine, C++, Lua and Luau. Systems and backend: Rust, C#, .NET, TypeScript, PostgreSQL, Docker, Linux."></picture>

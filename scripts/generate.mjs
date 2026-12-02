@@ -48,7 +48,6 @@ const icons = {
   'C#': file(raw('devicon/icons/csharp/csharp-plain.svg')),
   '.NET': simple(si.siDotnet),
   TypeScript: simple(si.siTypescript),
-  Go: simple(si.siGo),
   PostgreSQL: simple(si.siPostgresql),
   Docker: simple(si.siDocker),
   Linux: simple(si.siLinux),
@@ -117,7 +116,7 @@ const card = (item, c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 const groups = [
   { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP', 'Whisper'] },
   { label: 'Game development', items: ['Unreal Engine', 'C++', 'Lua / Luau'] },
-  { label: 'Systems & backend', items: ['Rust', 'C#', '.NET', 'TypeScript', 'Go', 'PostgreSQL', 'Docker', 'Linux'] },
+  { label: 'Systems & backend', items: ['Rust', 'C#', '.NET', 'TypeScript', 'PostgreSQL', 'Docker', 'Linux'] },
 ];
 const stack = (c) => {
   const column = 400, cell = 190, row = 42, top = 62;
