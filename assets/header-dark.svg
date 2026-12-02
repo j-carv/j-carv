@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="João Pedro Carvalho. Systems developer, backend and AI.">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.1" fill="#59636e"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0.2" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- The dot grid stays still; a soft patch of light drifts over it and reveals the dots it passes. -->
+    <mask id="light">
+      <circle r="330" fill="url(#glow)">
+        <animate attributeName="cx" dur="42s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.35;0.7;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1" values="930;520;1010;930"/>
+        <animate attributeName="cy" dur="42s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.35;0.7;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1" values="90;170;230;90"/>
+      </circle>
+    </mask>
+  </defs>
+  <rect width="1200" height="280" fill="url(#dots)" mask="url(#light)"/>
+  <text x="2" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-1" fill="#f0f6fc">João Pedro Carvalho</text>
+  <text x="4" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#9198a1">Systems developer · backend and AI · Minas Gerais, Brazil</text>
+  <rect y="279" width="1200" height="1" fill="#3d444d"/>
+</svg>
