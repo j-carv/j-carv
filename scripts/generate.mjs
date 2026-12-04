@@ -87,7 +87,7 @@ const cards = [
     tech: 'Rust · C23 · LSP',
   },
   {
-    id: 'rusty',
+    id: 'rusty-terminal',
     image: 'rusty.png',
     kicker: 'Systems · public alpha',
     title: 'Rusty',
