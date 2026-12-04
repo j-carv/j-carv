@@ -89,9 +89,9 @@ const cards = [
   {
     id: 'rusty',
     image: 'rusty.png',
-    kicker: 'Systems · private',
+    kicker: 'Systems · public alpha',
     title: 'Rusty',
-    lines: ['A native Windows terminal with tabs and splits,', 'on hand-written Win32 and GDI bindings.'],
+    lines: ['A native Windows terminal that fits in under 1 MB,', 'with tabs and splits, on hand-written Win32.'],
     tech: 'Rust · Win32 · GDI',
   },
 ];
