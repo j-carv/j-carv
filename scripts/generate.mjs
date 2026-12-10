@@ -1,6 +1,6 @@
 // Generates the project cards and the stack image used by README.md, in light and dark variants.
 // GitHub shows SVGs as plain images, so every icon is embedded and only system fonts are used.
-// Needs simple-icons, simple-icons-legacy (npm:simple-icons@13), devicon and lucide-static to be
+// Needs simple-icons, devicon and lucide-static to be
 // resolvable from the directory it is run in:  node <repo>/scripts/generate.mjs
 import { createRequire } from 'node:module';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -13,7 +13,6 @@ const load = async (name) => {
   return loaded.siRust ? loaded : loaded.default;
 };
 const si = await load('simple-icons');
-const legacy = await load(process.env.SIMPLE_ICONS_LEGACY ?? 'simple-icons-legacy');
 const raw = (name) => readFileSync(require.resolve(name), 'utf8');
 const assets = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets');
 
@@ -40,8 +39,8 @@ const icons = {
   LLMs: file(raw('lucide-static/icons/brain-circuit.svg'), true),
   RAG: file(raw('lucide-static/icons/file-search.svg'), true),
   MCP: simple(si.siModelcontextprotocol),
-  Whisper: simple(legacy.siOpenai),
   'Unreal Engine': simple(si.siUnrealengine),
+  Godot: simple(si.siGodotengine),
   'C++': simple(si.siCplusplus),
   'Lua / Luau': simple(si.siLua),
   Rust: simple(si.siRust),
@@ -114,9 +113,9 @@ const card = (item, c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 `;
 
 const groups = [
-  { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP', 'Whisper'] },
-  { label: 'Game development', items: ['Unreal Engine', 'C++', 'Lua / Luau'] },
-  { label: 'Systems & backend', items: ['Rust', 'C#', '.NET', 'TypeScript', 'PostgreSQL', 'Docker', 'Linux'] },
+  { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP'] },
+  { label: 'Game development', items: ['Unreal Engine', 'Godot'] },
+  { label: 'Systems & backend', items: ['Rust', 'C++', 'C#', '.NET', 'TypeScript', 'Lua / Luau', 'PostgreSQL', 'Docker', 'Linux'] },
 ];
 const stack = (c) => {
   const column = 400, cell = 190, row = 42, top = 62;
