@@ -115,7 +115,7 @@ const card = (item, c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 const groups = [
   { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP'] },
   { label: 'Game development', items: ['Unreal Engine', 'Godot'] },
-  { label: 'Systems & backend', items: ['Rust', 'C++', 'C#', '.NET', 'TypeScript', Lua, 'PostgreSQL', 'Docker', 'Linux'] },
+  { label: 'Systems & backend', items: ['Rust', 'C++', 'C#', '.NET', 'TypeScript', 'Lua', 'PostgreSQL', 'Docker', 'Linux'] },
 ];
 const stack = (c) => {
   const column = 400, cell = 190, row = 42, top = 62;
