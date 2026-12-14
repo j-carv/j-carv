@@ -38,6 +38,7 @@ const icons = {
   NumPy: simple(si.siNumpy),
   LLMs: file(raw('lucide-static/icons/brain-circuit.svg'), true),
   RAG: file(raw('lucide-static/icons/file-search.svg'), true),
+  'Fine-tuning': file(raw('lucide-static/icons/sliders-horizontal.svg'), true),
   MCP: simple(si.siModelcontextprotocol),
   'C++': simple(si.siCplusplus),
   Lua: simple(si.siLua),
@@ -111,7 +112,7 @@ const card = (item, c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 `;
 
 const groups = [
-  { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP'] },
+  { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'Fine-tuning', 'MCP'] },
   { label: 'Systems & backend', items: ['Rust', 'C++', 'C#', '.NET', 'TypeScript', 'Lua', 'PostgreSQL', 'Docker', 'Linux'] },
 ];
 const stack = (c) => {
