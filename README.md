@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="João Pedro Carvalho. AI and machine learning, systems."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="João Pedro Carvalho. Applied AI engineer: machine learning, LLMs and systems."></picture>
 
 I work on applied AI and machine learning, and I make games. At [mgCode](https://mgcode.com.br/) I lead the AI work: LLM pipelines, retrieval, speech-to-text and deep learning research on vision models. On my own time I build tools for coding agents, a language for games and a horror game in Unreal Engine.
 
