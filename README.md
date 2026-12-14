@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="João Pedro Carvalho. Applied AI engineer: machine learning, LLMs and systems."></picture>
 
-I work on applied AI and machine learning. At [mgCode](https://mgcode.com.br/) I lead the AI work: LLM pipelines, retrieval, speech-to-text and deep learning research on vision models. On my own time I build tools for coding agents, a Windows terminal, a programming language and a Whisper engine that runs in the browser.
+I work on applied AI and machine learning: LLM pipelines, retrieval, speech-to-text and deep learning research on vision models. I also build tools for coding agents, a Windows terminal, a programming language and a Whisper engine that runs in the browser.
 
 [Portfolio](https://joaopedrocarvalho.fl4k.dev/) · [Português](https://joaopedrocarvalho.fl4k.dev/pt/) · [Email](mailto:joaopedro7281818@gmail.com)
 
