@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="João Pedro Carvalho. Applied AI engineer: machine learning, LLMs and systems."></picture>
 
-I work on applied AI and machine learning: LLM pipelines, retrieval (RAG), speech-to-text, fine-tuning and deep learning research on vision models. What I enjoy most is adapting models to real problems and writing the low-level software that runs them.
+I work on applied AI and machine learning: LLM pipelines, retrieval (RAG), speech-to-text, fine-tuning and deep learning research on vision models. I like finding unconventional solutions: getting more out of models with less compute, adapting them to real problems and writing the low-level software that makes it possible.
 
 [Portfolio](https://joaopedrocarvalho.fl4k.dev/) · [Português](https://joaopedrocarvalho.fl4k.dev/pt/) · [Email](mailto:joaopedro7281818@gmail.com)
 
