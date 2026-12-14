@@ -38,8 +38,8 @@ const icons = {
   NumPy: simple(si.siNumpy),
   LLMs: file(raw('lucide-static/icons/brain-circuit.svg'), true),
   RAG: file(raw('lucide-static/icons/file-search.svg'), true),
+  'Fine-tuning': file(raw('lucide-static/icons/sliders-horizontal.svg'), true),
   MCP: simple(si.siModelcontextprotocol),
-  'Unreal Engine': simple(si.siUnrealengine),
   'C++': simple(si.siCplusplus),
   Lua: simple(si.siLua),
   Rust: simple(si.siRust),
@@ -69,19 +69,19 @@ const cards = [
     tech: 'TypeScript · React · Go · ACP · MCP · Whisper',
   },
   {
-    id: 'game',
-    mark: 'Unreal Engine',
-    kicker: 'Game development · solo',
-    title: 'Mascot horror game',
-    lines: ['An episodic horror game in Unreal Engine 5.9.', 'First chapter planned for late 2027, free.'],
-    tech: 'Unreal Engine 5.9',
+    id: 'whsp',
+    image: 'whsp.png',
+    kicker: 'Speech recognition · private',
+    title: 'whsp.js',
+    lines: ['Whisper speech recognition that runs entirely', 'in the browser, on WebGPU and WebAssembly.'],
+    tech: 'TypeScript · Rust · WebGPU · WGSL · WebAssembly',
   },
   {
     id: 'carbide',
     image: 'carbide.png',
-    kicker: 'Game technology · private',
+    kicker: 'Languages · private',
     title: 'Carbide',
-    lines: ['A language and tools for games: TypeScript-like', 'syntax, static analysis and compilation to C23.'],
+    lines: ['A language and tools with TypeScript-like syntax,', 'static analysis and compilation to C23.'],
     tech: 'Rust · C23 · LSP',
   },
   {
@@ -112,7 +112,7 @@ const card = (item, c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 `;
 
 const groups = [
-  { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP'] },
+  { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'Fine-tuning', 'MCP'] },
   { label: 'Systems & backend', items: ['Rust', 'C++', 'C#', '.NET', 'TypeScript', 'Lua', 'PostgreSQL', 'Docker', 'Linux'] },
 ];
 const stack = (c) => {
