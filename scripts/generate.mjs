@@ -40,7 +40,6 @@ const icons = {
   RAG: file(raw('lucide-static/icons/file-search.svg'), true),
   MCP: simple(si.siModelcontextprotocol),
   'Unreal Engine': simple(si.siUnrealengine),
-  Godot: simple(si.siGodotengine),
   'C++': simple(si.siCplusplus),
   Lua: simple(si.siLua),
   Rust: simple(si.siRust),
@@ -114,16 +113,16 @@ const card = (item, c) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 
 const groups = [
   { label: 'AI & machine learning', items: ['Python', 'PyTorch', 'NumPy', 'LLMs', 'RAG', 'MCP'] },
-  { label: 'Game development', items: ['Unreal Engine', 'Godot'] },
   { label: 'Systems & backend', items: ['Rust', 'C++', 'C#', '.NET', 'TypeScript', 'Lua', 'PostgreSQL', 'Docker', 'Linux'] },
 ];
 const stack = (c) => {
-  const column = 400, cell = 190, row = 42, top = 62;
-  const height = top + Math.max(...groups.map((g) => Math.ceil(g.items.length / 2))) * row + 4;
+  const column = 1200 / groups.length, cell = 180, row = 42, top = 62;
+  const perRow = Math.floor((column - 24) / cell);
+  const height = top + Math.max(...groups.map((g) => Math.ceil(g.items.length / perRow))) * row + 4;
   const body = groups.map((group, g) => {
     const x0 = g * column + (g ? 24 : 0);
     const items = group.items.map((name, i) => {
-      const x = x0 + (i % 2) * cell, y = top + Math.floor(i / 2) * row;
+      const x = x0 + (i % perRow) * cell, y = top + Math.floor(i / perRow) * row;
       return `${drawIcon(icons[name], x, y, 24, c.ink)}<text x="${x + 36}" y="${y + 19}" font-family="${SANS}" font-size="20" fill="${c.ink}">${esc(name)}</text>`;
     });
     return `<text x="${x0}" y="20" font-family="${SANS}" font-size="14.5" letter-spacing="1.3" fill="${c.muted}">${esc(group.label.toUpperCase())}</text>

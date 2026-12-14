@@ -17,6 +17,6 @@
   </defs>
   <rect width="1200" height="280" fill="url(#dots)" mask="url(#light)"/>
   <text x="2" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-1" fill="#f0f6fc">João Pedro Carvalho</text>
-  <text x="4" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#9198a1">AI and machine learning · game development · systems</text>
+  <text x="4" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#9198a1">AI and machine learning · systems</text>
   <rect y="279" width="1200" height="1" fill="#3d444d"/>
 </svg>
