@@ -69,6 +69,14 @@ const cards = [
     tech: 'TypeScript · React · Go · ACP · MCP · Whisper',
   },
   {
+    id: 'opendecompile',
+    image: 'opendecompile.png',
+    kicker: 'AI datasets · open source',
+    title: 'OpenDecompile-Reasoning',
+    lines: ['Verified datasets for decompilation reasoning,', 'checked by differential fuzzing.'],
+    tech: 'Python · Ghidra · C · C++ · Rust · Zig',
+  },
+  {
     id: 'whsp',
     image: 'whsp.png',
     kicker: 'Speech recognition · private',
