@@ -72,7 +72,7 @@ const cards = [
     id: 'opendecompile',
     image: 'opendecompile.png',
     kicker: 'AI datasets · open source',
-    title: 'OpenDecompile-Reasoning',
+    title: 'OpenDecompile',
     lines: ['Verified datasets for decompilation reasoning,', 'checked by differential fuzzing.'],
     tech: 'Python · Ghidra · C · C++ · Rust · Zig',
   },
