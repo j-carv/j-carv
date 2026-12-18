@@ -77,14 +77,6 @@ const cards = [
     tech: 'Python · Ghidra · C · C++ · Rust · Zig',
   },
   {
-    id: 'whsp',
-    image: 'whsp.png',
-    kicker: 'Speech recognition · private',
-    title: 'whsp.js',
-    lines: ['Whisper speech recognition that runs entirely', 'in the browser, on WebGPU and WebAssembly.'],
-    tech: 'TypeScript · Rust · WebGPU · WGSL · WebAssembly',
-  },
-  {
     id: 'carbide',
     image: 'carbide.png',
     kicker: 'Languages · private',
